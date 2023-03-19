@@ -1,7 +1,7 @@
 - Start
 
 ```
-WsaClient /launch
+WsaClient /restart 0
 ```
 
 - Stop
